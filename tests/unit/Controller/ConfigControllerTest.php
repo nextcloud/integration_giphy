@@ -10,6 +10,7 @@ declare(strict_types=1);
 namespace OCA\Giphy\Tests\Controller;
 
 use OCA\Giphy\AppInfo\Application;
+use OCA\Giphy\AuditLog\AuditLogger;
 use OCA\Giphy\Controller\ConfigController;
 use OCP\AppFramework\Http;
 use OCP\AppFramework\Services\IAppConfig;
@@ -48,6 +49,7 @@ class ConfigControllerTest extends TestCase {
 			$this->appConfig,
 			$config,
 			$this->crypto,
+			$this->createMock(AuditLogger::class),
 			'admin',
 		);
 

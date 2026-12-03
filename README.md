@@ -20,6 +20,16 @@ You can create a Giphy API key at https://developers.giphy.com/dashboard
 
 > **Note:** When creating a Giphy API, select the "SDK" type.
 
+### Audit log
+
+When the **admin_audit** app is enabled, the app writes these actions to the audit log. On Nextcloud 36 and later, the operation is in the `data.operation` field of the entry.
+
+| Operation | Written when |
+|---|---|
+| `integration_giphy.admin_config.updated` | An admin changed a setting in the "Connected accounts" admin section. The value is written for the rating filter and the switches. For the API key, only the name of the setting is written. |
+
+The API key is never written to the audit log.
+
 ## 🛠️ State of maintenance
 
 While there are some things that could be done to further improve this app, the app is currently maintained with **limited effort**. This means:
