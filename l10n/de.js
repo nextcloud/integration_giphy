@@ -27,7 +27,7 @@ OC.L10N.register(
     "Searching gifs has been disabled by your administrator" : "Die Suche nach GIFs wurde von der Administration deaktiviert",
     "Gif link previews have been disabled by your administrator" : "GIF-Link-Vorschaubilder wurden von der Administration deaktiviert",
     "Loading GIF" : "Lade GIF",
-    "Search GIFs" : "Suche GIFs",
+    "Search GIFs" : "GIFs suchen",
     "Powered by Giphy" : "Unterstützt von Giphy",
     "Too many requests to Giphy. Please contact your administrator." : "Zu viele Anfragen an Giphy. Bitte an die Administration wenden.",
     "Failed to load GIFs" : "GIFs konnten nicht geladen werden",
