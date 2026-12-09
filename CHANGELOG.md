@@ -10,9 +10,17 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## 2.4.0 - 2026-12-09
+
 ### Added
 
 - Write changed admin settings to the admin audit log
+
+### Changed
+
+- Stop loading the rating filter on every request
+- Only accept the app's own settings, as strings, on the admin settings endpoints
+- Update dependencies & translations
 
 ### Removed
 
