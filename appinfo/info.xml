@@ -31,7 +31,7 @@ To use SmartPicker, start typing with `/giphy`.
     <screenshot>https://raw.githubusercontent.com/nextcloud/integration_giphy/main/screenshots/screenshot3.jpg</screenshot>
     <dependencies>
 		<php min-version="8.2"/>
-        <nextcloud min-version="33" max-version="36"/>
+        <nextcloud min-version="34" max-version="36"/>
     </dependencies>
     <settings>
         <admin>OCA\Giphy\Settings\Admin</admin>

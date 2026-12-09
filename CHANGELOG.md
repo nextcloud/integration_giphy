@@ -16,7 +16,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Removed
 
-- Nextcloud 32 and PHP 8.1 support
+- Nextcloud 32 and 33, and PHP 8.1 support
 
 ## 2.3.0 - 2026-10-02
 
