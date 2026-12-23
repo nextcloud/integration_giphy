@@ -89,7 +89,7 @@ export default {
 				showSuccess(t('integration_giphy', 'Giphy options saved'))
 			} catch (e) {
 				showError(t('integration_giphy', 'Failed to save Giphy options')
-					+ ': ' + e.response?.data?.error)
+					+ ': ' + (e.response?.data?.error ?? ''))
 			}
 		},
 	},
