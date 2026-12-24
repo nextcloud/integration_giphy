@@ -10,6 +10,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Stop showing "undefined" at the end of the error message when the personal settings cannot be saved
+
 ## 2.4.0 - 2026-12-09
 
 ### Added
