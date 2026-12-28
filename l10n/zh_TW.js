@@ -19,7 +19,7 @@ OC.L10N.register(
     "Giphy API key" : "Giphy API 金鑰",
     "You can create a Giphy API key in your Giphy developer settings." : "您可以在您的 Giphy 開發者設定中建立 Giphy API 金鑰。",
     "Giphy developer settings" : "Giphy 開發者設定",
-    "Rating filter" : "評價過濾條件",
+    "Rating filter" : "評價篩選條件",
     "Enable search provider for GIFs" : "啟用 GIF 搜尋提供者",
     "Enable Giphy link previews" : "啟用 Giphy 連結預覽",
     "Giphy options saved" : "已儲存 Giphy 選項",
