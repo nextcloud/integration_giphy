@@ -36,7 +36,7 @@ OC.L10N.register(
     "No results" : "Inga resultat",
     "No more GIFs" : "Inga fler GIF-bilder",
     "Fold all Giphy GIFs" : "Fäll ihop alla GIF-filer från Giphy",
-    "Unfold all Giphy GIFs" : "Expandera alla GIF-filer från Giphy",
+    "Unfold all Giphy GIFs" : "Fäll ut alla GIF-filer från Giphy",
     "GIFs are disabled" : "GIF-filer är inaktiverade"
 },
 "nplurals=2; plural=(n != 1);");
