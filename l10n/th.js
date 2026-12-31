@@ -5,7 +5,7 @@ OC.L10N.register(
     "GIF not found" : "ไม่พบ GIF",
     "Giphy GIFs" : "GIF จาก Giphy",
     "Bad HTTP method" : "เมธอด HTTP ไม่ถูกต้อง",
-    "Bad credentials" : "ข้อมูลรับรองไม่ถูกต้อง",
+    "Bad credentials" : "ข้อมูลประจำตัวไม่ถูกต้อง",
     "Connected accounts" : "บัญชีที่เชื่อมต่อ",
     "Giphy integration" : "การผสานรวม Giphy",
     "Integration of Giphy" : "การผสานรวมกับ Giphy",
